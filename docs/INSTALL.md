@@ -72,25 +72,32 @@ The Linux package was built and exercised in an emulated x86-64 Debian environme
 
 ## Troubleshooting
 
-**“Install capture tools” or “access denied”**  
+**“Install capture tools” or “access denied”**
+
 Complete the OS-specific capture setup above. Run the app as your normal user; do not give the entire app permanent administrator access.
 
-**No game connection found**  
+**No game connection found**
+
 Enter a map first. If several game clients are running, close the extra client. VPN, Wine/Proton or networking differences may prevent discovery. Send the exact error to support.
 
-**Rates are blank or stop updating**  
+**Rates are blank or stop updating**
+
 Check the recording status. Rates are hidden when traffic is stale or incomplete. A blank rate does not mean you gained nothing. Stop/save and start a new recording if needed.
 
-**The overlay is behind the game**  
+**The overlay is behind the game**
+
 Try windowed or borderless mode. Exclusive fullscreen and some desktop compositors can prevent third-party overlays from appearing above the game.
 
-**Items display as numbers**  
+**Items display as numbers**
+
 Choose the game's Data folder. The app uses your installation for item names and images; game assets are not included in the download.
 
-**Paid but still showing Free**  
+**Paid but still showing Free**
+
 Use the same Google account used for checkout, keep **Account & Pro** open briefly, and check your connection. Do not purchase a second subscription. Contact support with your account email and purchase reference privately—never post payment details in a public issue.
 
-**App blocked as damaged or malicious**  
+**App blocked as damaged or malicious**
+
 Stop. Re-download from the release page and check the checksum. Contact support if the warning remains. Do not remove quarantine attributes or disable your antivirus to force it open.
 
 ## Verify a download
