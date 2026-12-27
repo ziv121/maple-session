@@ -1,4 +1,4 @@
 const monthly=document.getElementById('monthly'),yearly=document.getElementById('yearly');
 function billing(annual){monthly.setAttribute('aria-pressed',String(!annual));yearly.setAttribute('aria-pressed',String(annual));const price=document.getElementById('pro-price');price.replaceChildren(document.createTextNode(annual?'$100 ':'$10 '));const unit=document.createElement('span');unit.textContent=annual?'/ year':'/ month';price.append(unit);document.getElementById('pro-billing').textContent=annual?'USD · billed yearly · $20 less than 12 monthly payments':'USD · billed monthly';}
 monthly.addEventListener('click',()=>billing(false));yearly.addEventListener('click',()=>billing(true));
-const source=new URL(location.href).searchParams.get('from');if(['reddit','discord','guild','creator','github'].includes(source))for(const link of document.querySelectorAll('[data-download]'))link.href+='?from='+source;
+const source=new URL(location.href).searchParams.get('from');if(['reddit','discord','guild','creator','github','scrolls','x'].includes(source))for(const link of document.querySelectorAll('[data-download]'))link.href+='?from='+source;

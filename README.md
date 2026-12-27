@@ -6,6 +6,8 @@ Track EXP and mesos while you play. Keep a small, movable counter above your gam
 
 [**Website, demo and downloads →**](https://maple.veerygames.com/?from=github)
 
+[Free Slain scroll-cost calculator](https://maple.veerygames.com/scrolls?from=github) — odds of reaching at least your target ATK, editable prices and early stopping. No install or account needed.
+
 ## Download
 
 You do not need Python, Git or a developer account. Download the installer for your computer:
