@@ -58,6 +58,8 @@ Recordings can contain game chat and other traffic using the captured ports. Do 
 
 ## Help
 
+[Join the beta discussion](https://github.com/ziv121/maple-session/discussions/1) for questions, setup feedback and a free-month tester code request.
+
 Email **support@veerygames.com** or [report a bug](https://github.com/ziv121/maple-session/issues/new/choose). Include your operating system, app version, what you expected and what happened. Crop or redact account details from screenshots.
 
 [Troubleshooting and uninstalling](docs/INSTALL.md#troubleshooting) · [Third-party software](THIRD_PARTY.md)
