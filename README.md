@@ -22,6 +22,12 @@ The Mac package is **Developer ID signed and notarized by Apple**. The Windows i
 
 [Release notes and checksums](https://github.com/ziv121/maple-session/releases/tag/v0.5.1-beta.1) · [What was tested](docs/TESTING.md)
 
+## See it before installing
+
+[Watch the 30-second demo](https://maple.veerygames.com/#demo). The demo and screenshot use simulated session data; they are not player results.
+
+[![Maple Session example report showing EXP and mesos earned, hourly rates, and session details. Simulated data.](website/overview.png)](https://maple.veerygames.com/#demo)
+
 ## Get started
 
 1. Install Maple Session. The first-run guide explains capture setup for your operating system; choose **Test capture access** to check it with a temporary local test packet.
