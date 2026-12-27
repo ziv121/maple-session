@@ -28,6 +28,7 @@ Modifying a Mac bundle invalidates its existing signature; a locally modified co
 
 Per-platform package versions and available license files are under `third-party/python-*`. Build-environment inventories also list build tools that may not be in the runtime. Python uses the PSF license; PyInstaller's bootloader distribution exception applies to the packaged launcher.
 
+- [certifi source and MPL-2.0 license](https://github.com/certifi/python-certifi/tree/2026.10.23): public TLS root certificates; notices in `third-party/certifi-2026.10.23`.
 - [Python source and license](https://www.python.org/downloads/source/)
 - [Qt licensing](https://doc.qt.io/qt-6/licensing.html)
 - [Qt for Python licenses](https://doc.qt.io/qtforpython-6/licenses.html)

@@ -1,6 +1,6 @@
 # Install Maple Session
 
-Download a package from the [release page](https://github.com/ziv121/maple-session/releases/tag/v0.5.0-beta.1). Do not use GitHub's automatically generated “Source code” ZIP: this repository contains download documentation, not the application.
+Download a package from the [release page](https://github.com/ziv121/maple-session/releases/tag/v0.5.1-beta.1). Do not use GitHub's automatically generated “Source code” ZIP: this repository contains download documentation, not the application.
 
 ## Windows
 
@@ -9,7 +9,7 @@ Download a package from the [release page](https://github.com/ziv121/maple-sessi
 1. Download and run the Maple Session installer. It installs for your Windows user and adds a Start menu entry.
 2. Install [Wireshark from its official site](https://www.wireshark.org/download.html), including its capture tools and **Npcap**. Choose the Wireshark build for your Windows architecture. The capture-driver installation may ask for administrator permission.
 3. If you want capture as a normal user, do not select Npcap's optional “Restrict Npcap driver's access to Administrators only” setting. On managed computers, follow your administrator's policy.
-4. Restart Windows if the capture installer asks. Open **Maple Session** from Start, enter a game map and choose **Start recording**.
+4. Restart Windows if the capture installer asks. Open **Maple Session** from Start and choose **Test capture access** in the setup guide. Then enter a game map and choose **Start recording**.
 
 The beta installer has no public code-signing certificate. SmartScreen may show “Windows protected your PC.” Only if the download came from this repository and you trust it, use **More info → Run anyway**, if Windows offers that option. Do not disable Defender or organization security policies. If Windows reports malware, stop and contact support.
 
@@ -24,7 +24,7 @@ You do not need to keep Wireshark open. Maple Session uses its capture tool in t
 1. Open the disk image and drag **Maple Session Portable** to **Applications**.
 2. Install [Wireshark](https://www.wireshark.org/download.html) in Applications. From its disk image, run **Install ChmodBPF.pkg** to grant your user packet-capture access. This is a one-time privileged setup; follow any restart or sign-out instructions.
 3. Open **Maple Session Portable** from Applications.
-4. If macOS blocks it because the developer cannot be verified, the beta is not notarized. After attempting to open it, use **System Settings → Privacy & Security → Open Anyway** only if you trust the downloaded file. Do not disable Gatekeeper system-wide.
+4. The package is Developer ID signed by **Ziv Shay** and notarized by Apple. Accept the normal first-open confirmation, then choose **Test capture access** in the setup guide. If macOS reports damage or malware, stop and contact support; do not disable Gatekeeper.
 5. Enter a map in the game and choose **Start recording**.
 
 Screen Recording and Accessibility permission are not required by this portable beta. If capture access fails, check the Wireshark capture setup rather than running Maple Session with sudo.
@@ -57,9 +57,13 @@ Sign out and back in so the group change takes effect. Open **Maple Session** fr
 
 A desktop secret service, such as GNOME Keyring, is needed to securely retain your account sign-in. If your minimal desktop does not include one, install and configure it through your distribution. Anonymous local tracking does not need a cloud account.
 
-The Linux package was built and exercised in an emulated x86-64 Debian environment. Linux game discovery, Wine/Proton differences and compositor behavior remain unverified. Prefer X11 for beta overlay testing; Wayland can restrict always-on-top behavior.
+The Linux package was built in an emulated x86-64 Debian environment, then also tested with native amd64 execution on a Kali Linux VPS, including X11 GUI and localhost capture. Linux game discovery, Wine/Proton differences and compositor behavior remain unverified. Prefer X11 for beta overlay testing; Wayland can restrict always-on-top behavior.
 
 [Wireshark's non-root capture instructions](https://gitlab.com/wireshark/wireshark/-/blob/master/packaging/debian/README.Debian)
+
+## Capture setup guide
+
+The guide opens on first launch and is available later from **Help → Set up capture**. It explains the required tools, checks whether they are installed, and offers **Test capture access**. The test sends a unique UDP packet over your computer’s loopback interface, captures only that local test port and deletes the temporary recording. It does not run the game or upload anything. A passing test confirms local capture access, not game compatibility.
 
 ## First recording
 
@@ -123,7 +127,9 @@ Checksums detect a changed or incomplete file. They do not replace publisher sig
 
 ## Update or uninstall
 
-Stop and save a recording before updating. Close the app, then install the newer package.
+Choose **Help → Check for updates**. The app contacts GitHub, selects the package for your OS, and verifies the downloaded file against the release checksum. You choose when to open the installer; nothing installs silently. On macOS, the updater also requires the Maple Session Developer ID and successful notarization verification. On Windows, download marking preserves SmartScreen checks.
+
+Stop and save a recording before updating. Close the app, then install the newer package. Linux users install the downloaded `.deb` with their package manager. Your recordings and settings are kept. If you use 0.5.0, download 0.5.1 manually once to get the updater.
 
 - **Windows:** Settings → Apps → Installed apps → Maple Session → Uninstall.
 - **macOS:** move Maple Session Portable from Applications to Trash.

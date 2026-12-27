@@ -10,22 +10,24 @@ You do not need Python, Git or a developer account. Download the installer for y
 
 | Computer | Download | Install guide |
 | --- | --- | --- |
-| Windows 11, x64 app | [Windows installer](https://github.com/ziv121/maple-session/releases/download/v0.5.0-beta.1/Maple-Session-Windows-x64-Setup.exe) | [Windows setup](docs/INSTALL.md#windows) |
-| Apple Silicon Mac, macOS 14.4 or later | [Mac disk image](https://github.com/ziv121/maple-session/releases/download/v0.5.0-beta.1/Maple-Session-macOS-Apple-Silicon.dmg) | [Mac setup](docs/INSTALL.md#macos) |
-| Debian 12+ / Ubuntu 24.04+, Intel or AMD 64-bit | [Linux package](https://github.com/ziv121/maple-session/releases/download/v0.5.0-beta.1/Maple-Session-Linux-amd64.deb) | [Linux setup](docs/INSTALL.md#linux) |
+| Windows 11, x64 app | [Windows installer](https://github.com/ziv121/maple-session/releases/download/v0.5.1-beta.1/Maple-Session-Windows-x64-Setup.exe) | [Windows setup](docs/INSTALL.md#windows) |
+| Apple Silicon Mac, macOS 14.4 or later | [Mac disk image](https://github.com/ziv121/maple-session/releases/download/v0.5.1-beta.1/Maple-Session-macOS-Apple-Silicon.dmg) | [Mac setup](docs/INSTALL.md#macos) |
+| Debian 12+ / Ubuntu 24.04+, Intel or AMD 64-bit | [Linux package](https://github.com/ziv121/maple-session/releases/download/v0.5.1-beta.1/Maple-Session-Linux-amd64.deb) | [Linux setup](docs/INSTALL.md#linux) |
 
-These beta downloads are **not publicly signed or notarized**. Windows and macOS may show an unknown-publisher warning. Read the installation guide before continuing. There is no Intel Mac package in this release.
+The Mac package is **Developer ID signed and notarized by Apple**. The Windows installer is still unsigned and may show an unknown-publisher warning. There is no Intel Mac package in this release.
 
-[Release notes and checksums](https://github.com/ziv121/maple-session/releases/tag/v0.5.0-beta.1) · [What was tested](docs/TESTING.md)
+[Release notes and checksums](https://github.com/ziv121/maple-session/releases/tag/v0.5.1-beta.1) · [What was tested](docs/TESTING.md)
 
 ## Get started
 
-1. Install Maple Session and complete the one-time capture setup for your operating system.
+1. Install Maple Session. The first-run guide explains capture setup for your operating system; choose **Test capture access** to check it with a temporary local test packet.
 2. Open the game and enter a map, then choose **Start recording** in Maple Session.
 3. Read the first-use capture notice. The floating counter appears during recording; drag it to a convenient position.
 4. Choose **Stop & save** when finished. The counter disappears and the report stays available.
 
 Start recording before earning rewards. If the game connection changes or data stops arriving, check the status message. Missing data is not a zero gain.
+
+Use **Help → Set up capture** to reopen the guide, or **Help → Check for updates** to download a newer version. Updates are checked and installed only when you choose. If you have 0.5.0, download this release manually once to get the updater.
 
 ## Free and Pro
 
