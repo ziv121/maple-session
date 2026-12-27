@@ -1,0 +1,152 @@
+[
+  {
+    "name": "setuptools",
+    "version": "84.2.1",
+    "source": "Source, https://github.com/pypa/setuptools"
+  },
+  {
+    "name": "pyobjc-framework-ApplicationServices",
+    "version": "13.1",
+    "source": "https://github.com/ronaldoussoren/pyobjc"
+  },
+  {
+    "name": "jaraco.classes",
+    "version": "3.4.0",
+    "source": "https://github.com/jaraco/jaraco.classes"
+  },
+  {
+    "name": "jaraco.context",
+    "version": "6.1.2",
+    "source": "Source, https://github.com/jaraco/jaraco.context"
+  },
+  {
+    "name": "altgraph",
+    "version": "0.17.5",
+    "source": "https://altgraph.readthedocs.io"
+  },
+  {
+    "name": "websockets",
+    "version": "17.3",
+    "source": "Homepage, https://github.com/python-websockets/websockets"
+  },
+  {
+    "name": "pyinstaller-hooks-contrib",
+    "version": "2026.10",
+    "source": "https://github.com/pyinstaller/pyinstaller-hooks-contrib"
+  },
+  {
+    "name": "shiboken6",
+    "version": "6.12.0",
+    "source": "Homepage, https://pyside.org"
+  },
+  {
+    "name": "pyobjc-core",
+    "version": "13.1",
+    "source": "https://github.com/ronaldoussoren/pyobjc"
+  },
+  {
+    "name": "jaraco.functools",
+    "version": "4.6.0",
+    "source": "Source, https://github.com/jaraco/jaraco.functools"
+  },
+  {
+    "name": "packaging",
+    "version": "26.4",
+    "source": "Documentation, https://packaging.pypa.io/"
+  },
+  {
+    "name": "cryptography",
+    "version": "50.0.2",
+    "source": "changelog, https://cryptography.io/en/latest/changelog/"
+  },
+  {
+    "name": "pycparser",
+    "version": "3.12",
+    "source": "Homepage, https://github.com/eliben/pycparser"
+  },
+  {
+    "name": "pyinstaller",
+    "version": "6.22.3",
+    "source": "Homepage, https://pyinstaller.org"
+  },
+  {
+    "name": "macholib",
+    "version": "1.16.4",
+    "source": "http://github.com/ronaldoussoren/macholib"
+  },
+  {
+    "name": "PySide6_Essentials",
+    "version": "6.12.0",
+    "source": "Homepage, https://pyside.org"
+  },
+  {
+    "name": "cffi",
+    "version": "2.1.1",
+    "source": "Documentation, https://cffi.readthedocs.io/"
+  },
+  {
+    "name": "pip",
+    "version": "26.2.2",
+    "source": "Changelog, https://pip.pypa.io/en/stable/news/"
+  },
+  {
+    "name": "pyobjc-framework-Cocoa",
+    "version": "13.1",
+    "source": "https://github.com/ronaldoussoren/pyobjc"
+  },
+  {
+    "name": "PySide6_WebEngine",
+    "version": "6.12.0.140",
+    "source": "Homepage, https://pyside.org"
+  },
+  {
+    "name": "PySide6",
+    "version": "6.12.0",
+    "source": "Homepage, https://pyside.org"
+  },
+  {
+    "name": "more-itertools",
+    "version": "11.2.1",
+    "source": "Documentation, https://more-itertools.readthedocs.io/en/stable/"
+  },
+  {
+    "name": "PySide6_Pdf",
+    "version": "6.12.0.140",
+    "source": "Homepage, https://pyside.org"
+  },
+  {
+    "name": "PySide6_Addons",
+    "version": "6.12.0",
+    "source": "Homepage, https://pyside.org"
+  },
+  {
+    "name": "psutil",
+    "version": "7.2.2",
+    "source": "https://github.com/giampaolo/psutil"
+  },
+  {
+    "name": "pyobjc-framework-Quartz",
+    "version": "13.1",
+    "source": "https://github.com/ronaldoussoren/pyobjc"
+  },
+  {
+    "name": "pyobjc-framework-CoreText",
+    "version": "13.1",
+    "source": "https://github.com/ronaldoussoren/pyobjc"
+  },
+  {
+    "name": "pynput",
+    "version": "1.8.2",
+    "source": "https://github.com/moses-palmer/pynput"
+  },
+  {
+    "name": "keyring",
+    "version": "25.7.0",
+    "source": "Source, https://github.com/jaraco/keyring"
+  },
+  {
+    "name": "six",
+    "version": "1.17.0",
+    "source": "https://github.com/benjaminp/six"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "name": "pip",
+    "version": "25.0.1",
+    "source": "Homepage, https://pip.pypa.io/"
+  },
+  {
+    "name": "websockets",
+    "version": "17.3",
+    "source": "Homepage, https://github.com/python-websockets/websockets"
+  },
+  {
+    "name": "pycparser",
+    "version": "3.12",
+    "source": "Homepage, https://github.com/eliben/pycparser"
+  },
+  {
+    "name": "evdev",
+    "version": "2.0.0",
+    "source": "Homepage, https://github.com/gvalkov/python-evdev"
+  },
+  {
+    "name": "SecretStorage",
+    "version": "3.5.0",
+    "source": "Homepage, https://github.com/mitya57/secretstorage"
+  },
+  {
+    "name": "jaraco.context",
+    "version": "6.1.2",
+    "source": "Source, https://github.com/jaraco/jaraco.context"
+  },
+  {
+    "name": "cffi",
+    "version": "2.1.1",
+    "source": "Documentation, https://cffi.readthedocs.io/"
+  },
+  {
+    "name": "six",
+    "version": "1.17.0",
+    "source": "https://github.com/benjaminp/six"
+  },
+  {
+    "name": "altgraph",
+    "version": "0.17.5",
+    "source": "https://altgraph.readthedocs.io"
+  },
+  {
+    "name": "jeepney",
+    "version": "0.9.0",
+    "source": "Documentation, https://jeepney.readthedocs.io/en/latest/"
+  },
+  {
+    "name": "pyinstaller",
+    "version": "6.22.3",
+    "source": "Homepage, https://pyinstaller.org"
+  },
+  {
+    "name": "cryptography",
+    "version": "50.0.2",
+    "source": "changelog, https://cryptography.io/en/latest/changelog/"
+  },
+  {
+    "name": "pynput",
+    "version": "1.8.2",
+    "source": "https://github.com/moses-palmer/pynput"
+  },
+  {
+    "name": "psutil",
+    "version": "7.2.2",
+    "source": "https://github.com/giampaolo/psutil"
+  },
+  {
+    "name": "jaraco.functools",
+    "version": "4.6.0",
+    "source": "Source, https://github.com/jaraco/jaraco.functools"
+  },
+  {
+    "name": "more-itertools",
+    "version": "11.2.1",
+    "source": "Documentation, https://more-itertools.readthedocs.io/en/stable/"
+  },
+  {
+    "name": "setuptools",
+    "version": "84.2.1",
+    "source": "Source, https://github.com/pypa/setuptools"
+  },
+  {
+    "name": "PySide6_Essentials",
+    "version": "6.12.0",
+    "source": "Homepage, https://pyside.org"
+  },
+  {
+    "name": "packaging",
+    "version": "26.4",
+    "source": "Documentation, https://packaging.pypa.io/"
+  },
+  {
+    "name": "python-xlib",
+    "version": "0.33",
+    "source": "https://github.com/python-xlib/python-xlib"
+  },
+  {
+    "name": "shiboken6",
+    "version": "6.12.0",
+    "source": "Homepage, https://pyside.org"
+  },
+  {
+    "name": "keyring",
+    "version": "25.7.0",
+    "source": "Source, https://github.com/jaraco/keyring"
+  },
+  {
+    "name": "jaraco.classes",
+    "version": "3.4.0",
+    "source": "https://github.com/jaraco/jaraco.classes"
+  },
+  {
+    "name": "pyinstaller-hooks-contrib",
+    "version": "2026.10",
+    "source": "https://github.com/pyinstaller/pyinstaller-hooks-contrib"
+  }
+]

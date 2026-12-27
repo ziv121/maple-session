@@ -1,27 +1,63 @@
 # Maple Session
 
-Track your MapleStory session's EXP and mesos, with an optional floating counter.
+Track EXP and mesos while you play. Keep a small, movable counter above your game and save your session when you're done.
 
-This repository is the public home for Maple Session downloads and release notes.
-The application source and hosted services are maintained separately.
+**Public beta · No screen recording or OCR required · Buff automation is not included**
 
-## Downloads
+## Download
 
-Public installers are not available yet. Download links will appear in
-[Releases](https://github.com/ziv121/maple-session/releases) once a public build is ready.
+You do not need Python, Git or a developer account. Download the installer for your computer:
 
-## Plans
+| Computer | Download | Install guide |
+| --- | --- | --- |
+| Windows 11, x64 app | [Windows installer](https://github.com/ziv121/maple-session/releases/download/v0.5.0-beta.1/Maple-Session-Windows-x64-Setup.exe) | [Windows setup](docs/INSTALL.md#windows) |
+| Apple Silicon Mac, macOS 14.4 or later | [Mac disk image](https://github.com/ziv121/maple-session/releases/download/v0.5.0-beta.1/Maple-Session-macOS-Apple-Silicon.dmg) | [Mac setup](docs/INSTALL.md#macos) |
+| Debian 12+ / Ubuntu 24.04+, Intel or AMD 64-bit | [Linux package](https://github.com/ziv121/maple-session/releases/download/v0.5.0-beta.1/Maple-Session-Linux-amd64.deb) | [Linux setup](docs/INSTALL.md#linux) |
 
-- **Free:** local EXP and mesos tracking.
-- **Pro:** item-drop analysis, profit estimates that include potion costs, and access to saved cloud session summaries.
+These beta downloads are **not publicly signed or notarized**. Windows and macOS may show an unknown-publisher warning. Read the installation guide before continuing. There is no Intel Mac package in this release.
 
-Pro is planned at **$10/month** or **$100/year**. Estimates depend on the recorded
-data and available item prices; they are not guaranteed sale proceeds.
+[Release notes and checksums](https://github.com/ziv121/maple-session/releases/tag/v0.5.0-beta.1) · [What was tested](docs/TESTING.md)
 
-## Reporting a problem
+## Get started
 
-Use [Issues](https://github.com/ziv121/maple-session/issues) for bugs and feedback.
-Include your operating system, app version, and steps to reproduce the problem.
-Do not post passwords, access tokens, raw game recordings, or personal information.
+1. Install Maple Session and complete the one-time capture setup for your operating system.
+2. Open the game and enter a map, then choose **Start recording** in Maple Session.
+3. Read the first-use capture notice. The floating counter appears during recording; drag it to a convenient position.
+4. Choose **Stop & save** when finished. The counter disappears and the report stays available.
 
-Maple Session is an independent project and is not affiliated with or endorsed by Nexon.
+Start recording before earning rewards. If the game connection changes or data stops arriving, check the status message. Missing data is not a zero gain.
+
+## Free and Pro
+
+| Feature | Free | Pro |
+| --- | --- | --- |
+| Local EXP and mesos tracking | Included | Included |
+| Live floating counter and saved local reports | Included | Included |
+| Personal items and nearby-drop analysis | — | Included |
+| Profit estimates, including confirmed potion costs | — | Included |
+| Access to saved cloud session history | — | Included |
+| Price | Free | $10/month or $100/year |
+
+No account is needed for basic local tracking. Use **Account & Pro** in the app to sign in with Google, choose a plan or redeem a code. Checkout and sign-in use your browser, then return you to the app. Paid access updates after the server confirms the purchase; it may take a short time.
+
+Signing in allows compact session summaries to be saved to your account. Raw recordings stay on your computer. Pro analysis sends selected game messages to the hosted analysis service. Item values and profit are estimates, not guaranteed selling prices. Nearby drops are not necessarily your party's drops.
+
+Map/level decoding, party-kill attribution, solo estimates and training-spot rankings are not verified beta promises. The beta may display incomplete or unavailable data when capture messages or price data are missing.
+
+## Privacy and permissions
+
+Maple Session reads game network traffic; it does not record your screen. Capture setup may require an administrator once to install a driver or grant capture access. Run the app itself as your normal user. This beta does not ask for keyboard automation access.
+
+Recordings can contain game chat and other traffic using the captured ports. Do not upload raw recordings to public GitHub issues. Anonymous diagnostics are optional and off by default. No app can promise zero risk or compatibility with every game update.
+
+[Privacy](https://maple-session-billing.zivtools.workers.dev/privacy) · [Terms](https://maple-session-billing.zivtools.workers.dev/terms) · [Refunds](https://maple-session-billing.zivtools.workers.dev/refunds)
+
+## Help
+
+Email **support@veerygames.com** or [report a bug](https://github.com/ziv121/maple-session/issues/new/choose). Include your operating system, app version, what you expected and what happened. Crop or redact account details from screenshots.
+
+[Troubleshooting and uninstalling](docs/INSTALL.md#troubleshooting) · [Third-party software](THIRD_PARTY.md)
+
+This public repository contains downloads, installation instructions and release information. Application source and hosted services are maintained separately.
+
+Maple Session is an independent project, not affiliated with or endorsed by Nexon.
