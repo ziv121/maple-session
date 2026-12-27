@@ -4,6 +4,8 @@ Track EXP and mesos while you play. Keep a small, movable counter above your gam
 
 **Public beta · No screen recording or OCR required · Buff automation is not included**
 
+[**Website, demo and downloads →**](https://maple.veerygames.com/?from=github)
+
 ## Download
 
 You do not need Python, Git or a developer account. Download the installer for your computer:

@@ -1,0 +1,1 @@
+Public landing-page assets for https://maple.veerygames.com/. Deployment uses the private Cloudflare service; this folder contains no billing code or credentials. The app tour uses clearly labelled simulated data.
