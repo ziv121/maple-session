@@ -1,6 +1,6 @@
 # Install Maple Session
 
-Download a package from the [release page](https://github.com/ziv121/maple-session/releases/tag/v0.5.1-beta.1). Do not use GitHub's automatically generated “Source code” ZIP: this repository contains download documentation, not the application.
+Download a package from the [release page](https://github.com/foo121/maple-session/releases/tag/v0.5.1-beta.1). Do not use GitHub's automatically generated “Source code” ZIP: this repository contains download documentation, not the application.
 
 ## Windows
 

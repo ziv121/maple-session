@@ -14,13 +14,13 @@ You do not need Python, Git or a developer account. Download the installer for y
 
 | Computer | Download | Install guide |
 | --- | --- | --- |
-| Windows 11, x64 app | [Windows installer](https://github.com/ziv121/maple-session/releases/download/v0.5.1-beta.1/Maple-Session-Windows-x64-Setup.exe) | [Windows setup](docs/INSTALL.md#windows) |
-| Apple Silicon Mac, macOS 14.4 or later | [Mac disk image](https://github.com/ziv121/maple-session/releases/download/v0.5.1-beta.1/Maple-Session-macOS-Apple-Silicon.dmg) | [Mac setup](docs/INSTALL.md#macos) |
-| Debian 12+ / Ubuntu 24.04+, Intel or AMD 64-bit | [Linux package](https://github.com/ziv121/maple-session/releases/download/v0.5.1-beta.1/Maple-Session-Linux-amd64.deb) | [Linux setup](docs/INSTALL.md#linux) |
+| Windows 11, x64 app | [Windows installer](https://github.com/foo121/maple-session/releases/download/v0.5.1-beta.1/Maple-Session-Windows-x64-Setup.exe) | [Windows setup](docs/INSTALL.md#windows) |
+| Apple Silicon Mac, macOS 14.4 or later | [Mac disk image](https://github.com/foo121/maple-session/releases/download/v0.5.1-beta.1/Maple-Session-macOS-Apple-Silicon.dmg) | [Mac setup](docs/INSTALL.md#macos) |
+| Debian 12+ / Ubuntu 24.04+, Intel or AMD 64-bit | [Linux package](https://github.com/foo121/maple-session/releases/download/v0.5.1-beta.1/Maple-Session-Linux-amd64.deb) | [Linux setup](docs/INSTALL.md#linux) |
 
 The Mac package is **Developer ID signed and notarized by Apple**. The Windows installer is still unsigned and may show an unknown-publisher warning. There is no Intel Mac package in this release.
 
-[Release notes and checksums](https://github.com/ziv121/maple-session/releases/tag/v0.5.1-beta.1) · [What was tested](docs/TESTING.md)
+[Release notes and checksums](https://github.com/foo121/maple-session/releases/tag/v0.5.1-beta.1) · [What was tested](docs/TESTING.md)
 
 ## See it before installing
 
@@ -66,9 +66,9 @@ Recordings can contain game chat and other traffic using the captured ports. Do 
 
 ## Help
 
-[Join the beta discussion](https://github.com/ziv121/maple-session/discussions/1) for questions, setup feedback and a free-month tester code request.
+[Join the beta discussion](https://github.com/foo121/maple-session/discussions/1) for questions, setup feedback and a free-month tester code request.
 
-Email **support@veerygames.com** or [report a bug](https://github.com/ziv121/maple-session/issues/new/choose). Include your operating system, app version, what you expected and what happened. Crop or redact account details from screenshots.
+Email **support@veerygames.com** or [report a bug](https://github.com/foo121/maple-session/issues/new/choose). Include your operating system, app version, what you expected and what happened. Crop or redact account details from screenshots.
 
 [Troubleshooting and uninstalling](docs/INSTALL.md#troubleshooting) · [Third-party software](THIRD_PARTY.md)
 
