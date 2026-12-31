@@ -24,9 +24,15 @@ The Mac package is **Developer ID signed and notarized by Apple**. The Windows i
 
 ## See it before installing
 
-[Watch the 30-second demo](https://maple.veerygames.com/#demo). The demo and screenshot use simulated session data; they are not player results.
+[Watch the 30-second demo](https://maple.veerygames.com/#demo) or [browse the screenshots](https://maple.veerygames.com/#screenshots). These show the current beta with simulated example data. Click an image to open it full size.
 
-[![Maple Session example report showing EXP and mesos earned, hourly rates, and session details. Simulated data.](website/overview.png)](https://maple.veerygames.com/#demo)
+| EXP and mesos (Free) | Your items (Pro) |
+| --- | --- |
+| [![Session totals and hourly rates](website/overview.png)](website/overview.png) | [![Items you collected](website/items.png)](website/items.png) |
+
+| Nearby drops (Pro) | Profit estimate (Pro) |
+| --- | --- |
+| [![Nearby drops and recorded pickups](website/nearby.png)](website/nearby.png) | [![Personal earnings and session costs](website/profit.png)](website/profit.png) |
 
 ## Get started
 
